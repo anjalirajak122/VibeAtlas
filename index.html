@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VibeAtlas - AI Travel Companion</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <h2 class="logo">VibeAtlas.</h2>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#explore">Explore</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#favorites">My Favourites</a>
+            <a href="#itinerary">Plan Trip</a>
+            <a href="#about">About</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <h1>Find Your Next <span>Happy Place.</span></h1>
+
+        <p>
+            Discover beautiful destinations.
+            Match your vibe. Plan your journey.
+        </p>
+
+        <a href="#explore" class="main-btn">
+            Start Exploring
+        </a>
+
+    </section>
+
+
+    <!-- Vibe Matcher -->
+    <section class="vibe-section" id="explore">
+
+        <h2>What's Your Travel Mood?</h2>
+
+        <p>Choose your mood and discover your perfect destination.</p>
+
+        <div class="vibe-container">
+
+            <button class="vibe-card">🏖️ Relaxing</button>
+
+            <button class="vibe-card">🏔️ Adventure</button>
+
+            <button class="vibe-card">🌿 Nature</button>
+
+            <button class="vibe-card">🏙️ City Explorer</button>
+
+        </div>
+
+<div class="budget-filter">
+
+    <h3>What's Your Travel Budget?</h3>
+
+    <select id="budget">
+        <option value="any">Any Budget</option>
+        <option value="5000">Under ₹5,000</option>
+        <option value="8000">₹5,000 - ₹8,000</option>
+        <option value="12000">₹8,000 - ₹12,000</option>
+    </select>
+
+</div>
+
+        <div id="recommendation">
+            <h3>Your recommended destinations will appear here!</h3>
+            <div id="result-container"></div>
+        </div>
+
+    </section>
+
+
+    <!-- Popular Destinations -->
+    <section class="destination-section" id="destinations">
+
+        <h2>Popular Destinations in India</h2>
+        <div class="search-box">
+    <input
+        type="text"
+        id="destination-search"
+        placeholder="Search destinations...">
+    <button onclick="searchDestinations()">Search</button>
+</div>
+<p id="search-message"></p>
+
+        <p>Explore some beautiful places for your next trip.</p>
+
+        <div class="destination-container">
+
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600" alt="Goa Beach">
+                <h3>Goa</h3>
+                <p>Beautiful beaches and relaxing vibes.</p>
+            </div>
+
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=600" alt="Manali Mountains">
+                <h3>Manali</h3>
+                <p>Mountains, snow and adventure.</p>
+            </div>
+
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?w=600" alt="Jaipur City">
+                <h3>Jaipur</h3>
+                <p>Culture, history and beautiful forts.</p>
+            </div>
+
+
+<div class="destination-card">
+    <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944" alt="Kerala">
+    <h3>Kerala</h3>
+    <p>Beautiful backwaters and green landscapes.</p>
+    <p>Estimated Budget: ₹8,000</p>
+</div>
+
+<div class="destination-card">
+    <img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a" alt="Udaipur">
+    <h3>Udaipur</h3>
+    <p>Lakes, palaces and royal culture.</p>
+    <p>Estimated Budget: ₹6,000</p>
+</div>
+
+<div class="destination-card">
+    <img src="https://images.unsplash.com/photo-1605649487212-47bdab064df7" alt="Rishikesh">
+    <h3>Rishikesh</h3>
+    <p>River views and peaceful nature.</p>
+    <p>Estimated Budget: ₹5,000</p>
+</div>
+
+<div class="destination-card">
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Shillong">
+    <h3>Shillong</h3>
+    <p>Beautiful hills and waterfalls.</p>
+    <p>Estimated Budget: ₹9,000</p>
+</div>
+
+<div class="destination-card">
+    <img src="https://images.unsplash.com/photo-1570168007204-dfb528c6958f" alt="Mumbai">
+    <h3>Mumbai</h3>
+    <p>Explore beaches and famous landmarks.</p>
+    <p>Estimated Budget: ₹4,000</p>
+</div>
+
+
+        </div>
+
+    </section>
+
+<section class="favorites-section" id="favorites">
+
+    <h2>❤️ My Favourite Places</h2>
+
+    <p>Your saved travel destinations.</p>
+
+    <div id="favorites-container">
+        <p>No favourite places saved yet!</p>
+    </div>
+
+</section>
+
+<section class="itinerary-section" id="itinerary">
+
+    <h2>Plan Your Perfect Trip</h2>
+
+    <p>Create a simple travel itinerary for your next journey.</p>
+
+    <div class="itinerary-form">
+
+        <label for="trip-destination">Choose Destination</label>
+
+        <select id="trip-destination">
+            <option value="">Select a destination</option>
+            <option value="Goa">Goa</option>
+            <option value="Manali">Manali</option>
+            <option value="Jaipur">Jaipur</option>
+            <option value="Kerala">Kerala</option>
+            <option value="Mumbai">Mumbai</option>
+            <option value="Rishikesh">Rishikesh</option>
+            <option value="Udaipur">Udaipur</option>
+            <option value="Shillong">Shillong</option>
+        </select>
+
+        <label for="trip-days">Select Trip Duration</label>
+
+        <select id="trip-days">
+            <option value="1">1 Day</option>
+            <option value="2">2 Days</option>
+            <option value="3">3 Days</option>
+        </select>
+
+        <button onclick="generateItinerary()">
+            Generate My Itinerary
+        </button>
+
+    </div>
+
+    <div id="itinerary-result"></div>
+
+</section>
+
+<!-- About VibeAtlas Section -->
+<section class="about-section" id="about">
+    <h2>About VibeAtlas</h2>
+
+    <p class="about-intro">
+        Your journey begins with the right vibe!
+    </p>
+
+    <div class="about-content">
+        <p>
+            VibeAtlas is a travel companion concept designed to make
+            trip planning simple and enjoyable. It helps users discover
+            destinations in India based on their travel mood and budget.
+        </p>
+
+        <p>
+            Users can explore destinations, save their favourite places
+            and create simple travel itineraries.
+        </p>
+    </div>
+</section>
+
+<footer class="footer">
+
+    <h2>VibeAtlas.</h2>
+
+    <p>Discover places. Match your vibe. Plan your journey.</p>
+
+    <p class="copyright">
+        © 2026 VibeAtlas. All rights reserved.
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

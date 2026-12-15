@@ -1,0 +1,519 @@
+
+/* Basic Settings */
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f9fc;
+    color: #243746;
+}
+
+
+/* Navigation Bar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background-color: white;
+}
+
+.logo {
+    color: #087e8b;
+    font-size: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+
+/* Hero Section */
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #d9f3f0, #fff0dc);
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #087e8b;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.main-btn {
+    display: inline-block;
+    background-color: #087e8b;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+
+/* Vibe Matcher */
+
+.vibe-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.vibe-section h2,
+.destination-section h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.vibe-section p,
+.destination-section > p {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.vibe-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.vibe-card {
+    padding: 20px 30px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+
+/* Destination Section */
+
+.destination-section {
+    text-align: center;
+    padding: 60px 8%;
+}
+
+.destination-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.destination-card {
+    background-color: white;
+    width: 280px;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.destination-card h3 {
+    padding: 12px 15px 5px;
+}
+
+.destination-card p {
+    padding: 0 15px 20px;
+    color: #777;
+}
+
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        margin: 0;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .destination-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+
+/* Recommendation Cards */
+
+#recommendation {
+    margin-top: 35px;
+}
+
+#recommendation > h3 {
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+.recommendation-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.recommendation-card {
+    width: 280px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.recommendation-card:hover {
+    transform: translateY(-5px);
+}
+
+.recommendation-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 15px;
+}
+
+.card-info h3 {
+    margin-bottom: 10px;
+}
+
+.card-info p {
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.card-info .budget {
+    color: #087e8b;
+    font-weight: bold;
+}
+
+
+/* Budget Filter */
+
+.budget-filter {
+    margin: 35px auto;
+    text-align: center;
+}
+
+.budget-filter h3 {
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.budget-filter select {
+    padding: 12px 20px;
+    border: 1px solid #087e8b;
+    border-radius: 10px;
+    font-size: 16px;
+    background-color: white;
+    cursor: pointer;
+}
+
+/* Favourite Button */
+
+.favorite-btn {
+    background-color: #087e8b;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.favorite-btn:hover {
+    background-color: #065e68;
+}
+
+
+/* Favourite Places Section */
+
+.favorites-section {
+    text-align: center;
+    padding: 60px 8%;
+    background-color: #eaf7f6;
+}
+
+.favorites-section h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.favorites-section > p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+#favorites-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.favorite-item {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 220px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.favorite-item button {
+    margin-top: 12px;
+    padding: 9px 18px;
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+
+/* Itinerary Generator */
+
+.itinerary-section {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #fff7ed;
+}
+
+.itinerary-section h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.itinerary-section > p {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.itinerary-form {
+    max-width: 450px;
+    margin: auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+.itinerary-form label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+.itinerary-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.itinerary-form button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 13px;
+    background-color: #087e8b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#itinerary-result {
+    max-width: 600px;
+    margin: 30px auto 0;
+}
+
+.itinerary-day {
+    background-color: white;
+    padding: 18px;
+    margin: 12px 0;
+    border-radius: 10px;
+    text-align: left;
+}
+
+/* Navigation Hover Effect */
+
+.nav-links a {
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #087e8b;
+}
+
+/* Button Hover Effects */
+
+.main-btn,
+.vibe-card,
+.favorite-btn,
+.itinerary-form button {
+    transition: all 0.3s ease;
+}
+
+.main-btn:hover,
+.itinerary-form button:hover {
+    background-color: #065e68;
+    transform: translateY(-3px);
+}
+
+.vibe-card:hover {
+    background-color: #d9f3f0;
+    border-color: #087e8b;
+    transform: translateY(-3px);
+}
+
+
+/* Footer */
+
+.footer {
+    background-color: #243746;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.footer h2 {
+    color: #70d6c9;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    margin: 10px 0;
+    color: #e0e0e0;
+}
+
+.footer .copyright {
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* Destination Search */
+
+.search-box {
+    margin: 25px auto;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.search-box input {
+    width: 280px;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.search-box button {
+    padding: 13px 22px;
+    background-color: #087e8b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+/* About VibeAtlas Section */
+.about-section {
+    padding: 65px 8%;
+    text-align: center;
+    background: linear-gradient(135deg, #e0f7fa, #f3e5f5);
+    border-radius: 20px;
+    margin: 40px 5%;
+}
+
+.about-section h2 {
+    color: #087e8b;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.about-intro {
+    color: #7b4397;
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.about-content {
+    max-width: 750px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: #444;
+    font-size: 16px;
+}
+
+.about-content p {
+    margin-bottom: 15px;
+}
+
+@media (max-width: 600px) {
+    .about-section {
+        padding: 40px 20px;
+        margin: 25px 12px;
+    }
+
+    .about-section h2 {
+        font-size: 26px;
+    }
+
+    .about-intro {
+        font-size: 17px;
+    }
+}
